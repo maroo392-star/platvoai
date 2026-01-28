@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://cozy-kataifi-734647.netlify.app/sitemap.xml
